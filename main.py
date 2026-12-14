@@ -17,3 +17,4 @@ os.makedirs(out, exist_ok=True)
 with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as fh:
     fh.write(text)
 print(f"wrote entry.txt ({len(text)} chars, {len(text.split())} words)")
+print(text)
